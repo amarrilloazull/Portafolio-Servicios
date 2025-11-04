@@ -1,0 +1,143 @@
+*, *::before, *::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-image: url("fondo.png");
+	background-repeat: no-repeat; /* Evita que la imagen del fondo se repita en mosaico. Solo se mostrará una vez */
+  background-attachment: fixed; /* Hace que se mantenga fija en la ventana del navegador */
+	background-size: cover; /* Ajusta el tamaño de la imagen de fondo para que cubra por completo el elemento */
+	color: white;
+	font-family: sans-serif;
+	line-height: 1.3; /* Atributo que mejora la legibilidad del texto. */
+	margin: 0;
+	padding: 0;
+}
+
+/* Header y navegación */
+
+#paginas { /* Estiliza el header y el contenido */	
+	width: 40%;
+	margin: 10px auto;
+	background-color: rgba(254, 255, 255, 0.8);
+	backdrop-filter: blur(10px);
+	border-bottom: 4px solid rgba(0, 0, 0, 0.1);
+	border-radius: 24px;
+	box-sizing: border-box;
+}
+
+#paginas nav { /* Hace que la caja sea flexible para estilizarlo */
+	display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+}
+
+#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+	display: flex;
+	margin: auto;
+	gap: 32px;
+}
+
+#paginas a { /* Estiliza el contenido dentro de la etiqueta "a" */
+	display: flex;
+	color: black;
+	text-decoration: none;
+	font-size: 20px;
+	margin-left: 16px;
+	font-family: "Rubik";
+}
+
+#paginas img { /* Ajusta el tamaño de la imagen como logo superior */
+	width: 40px;
+	height: 40px;
+}
+
+/* Información */
+
+.informacion {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  line-height: 1.6;
+}
+
+.informacion h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.contacto-datos p {
+  margin: 0.6rem;
+}
+
+.contacto-datos a {
+	color: green;
+}
+
+.mapa iframe {
+	width: 620px;
+	height: 320px;
+	border-radius: 19px;
+	border: 1px solid black;
+}
+
+.mapa a, .redes a {
+  color: green;
+  text-decoration: none;
+}
+
+.mapa a:hover,
+.redes a:hover {
+  text-decoration: underline;
+}
+
+.nota {
+  margin-top: 1.5rem;
+  font-style: italic;
+  color: #666;
+}
+
+
+/* Proporción en páginas */
+
+@media (min-width: 1600px) { /* Responsive para monitores grandes */
+  #paginas {
+		width: 40%;
+		margin: 10px auto;
+	}
+
+	#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+		gap: 40px;
+	}
+
+	#paginas a {
+		font-size: 22px;
+		margin-left: 20px;
+	}
+}
+
+@media (min-width: 1200px) and (max-width: 1599px) { /* Responsive para monitores de laptop, un poco pequeños y otros más grandes */
+	#paginas {
+		width: 50%;
+		margin: 10px auto;
+	}
+	
+	#paginas nav { /* Hace que la caja sea flexible para estilizarlo */
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+ 
+	}
+
+	#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+		gap: 32px;
+	}
+
+	#paginas a { /* Estiliza el contenido dentro de la etiqueta "a" */
+		font-size: 20px;
+		margin-left: 16px;
+	}
+}
