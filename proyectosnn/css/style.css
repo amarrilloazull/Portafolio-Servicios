@@ -1,0 +1,286 @@
+*, *::before, *::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	background-image: url("fondo.png");
+	background-repeat: no-repeat; /* Evita que la imagen del fondo se repita en mosaico. Solo se mostrará una vez */
+  background-attachment: fixed; /* Hace que se mantenga fija en la ventana del navegador */
+	background-size: cover; /* Ajusta el tamaño de la imagen de fondo para que cubra por completo el elemento */
+	color: white;
+	font-family: sans-serif;
+	line-height: 1.3; /* Atributo que mejora la legibilidad del texto. */
+	margin: 0;
+	padding: 0;
+}
+
+/* Header y navegación */
+
+#paginas { /* Estiliza el header y el contenido */	
+	width: 40%;
+	margin: 10px auto;
+	background-color: rgba(254, 255, 255, 0.8);
+	backdrop-filter: blur(10px);
+	border-bottom: 4px solid rgba(0, 0, 0, 0.1);
+	border-radius: 24px;
+	box-sizing: border-box;
+}
+
+#paginas nav { /* Hace que la caja sea flexible para estilizarlo */
+	display: flex;
+  align-items: center;
+  justify-content: space-between;
+ 
+}
+
+#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+	display: flex;
+	margin: auto;
+	gap: 32px;
+}
+
+#paginas a { /* Estiliza el contenido dentro de la etiqueta "a" */
+	display: flex;
+	color: black;
+	text-decoration: none;
+	font-size: 20px;
+	margin-left: 16px;
+	font-family: "Rubik";
+}
+
+#paginas img { /* Ajusta el tamaño de la imagen como logo superior */
+	width: 40px;
+	height: 40px;
+}
+
+
+/* Contenido principal  */
+
+#contenedor { /* Modifica el bloque que contiene todo el contenido principal*/
+	margin: 9vh auto;
+	padding: 20px;
+	max-width: 1200px;
+}
+
+.contenido { /* Transforma los elementos en un contenedor cuadrícula. Los alinea al centro*/
+	display: grid; /* Transforma el elemento HTML en un contenedor de cuadrícula */
+	grid-template-columns: 1fr auto; /* Pone todo en columna  */
+	grid-gap: 20px;
+	align-items: center;
+}
+
+#texto { /* Crea el espacio entre top hasta el elemento */
+	margin-top: 15vh;
+}
+
+.contenido h1 { /* Estilos del saludo */
+	font-size: 4em;
+  margin-bottom: 0;
+  text-shadow: 8px 6px 10px #000000;
+  line-height: 1.2; /* Ajusta el espacio entre líneas */
+  margin-left: 16.5vw;
+}
+
+.contenido h1 span { /* Estilo de la estiqueta "span" */
+	display: inline-block;
+	animation: wave 2s ease-in-out;
+}
+
+.contenido h1 span:nth-child(4) { /* Añadimos este color al cuatro elemento */
+	color: #00BFFF;
+}
+
+.contenido h1 span:nth-child(1) {
+	animation-delay: 0s;
+}
+
+.contenido h1 span:nth-child(2) {
+	animation-delay: 0.5s;
+}
+
+.contenido h1 span:nth-child(3) {
+	animation-delay: 0.7s;
+}
+
+.contenido h1 span:nth-child(4) {
+	animation-delay: 0.9s;
+}
+
+@keyframes wave {
+	0%, 100% {
+		transform: translateY(0);
+	}
+	50% {
+		transform: translateY(-20px);
+	}
+}
+
+.contenido h6 { /* Subtítulo "Desarrollador Junior" */
+	margin-top: 0;
+	margin-bottom: 15px;
+	font-size: 1.5em;
+	color: #a9a9a9;
+	margin-left: 250px;
+
+}
+
+.contenido p { /* Texto descriptivo */
+	max-width: 700px;
+  margin-top: 0;
+  padding: 15px 0;
+  font-size: 1.2em;
+  margin-left: 250px;
+  line-height: 1.4;
+}
+
+#foto img { /* Estilo de la imagen */
+	width: 180px;
+	height: 180px;
+	margin-left: 10px; 
+	border-radius: 50%;
+	box-shadow: 2px 2px 5px;
+	margin-top: 15vh;
+	margin-right: 5vw;
+}
+
+
+.l1 {
+	transform: translateZ(100px);
+}
+
+.l2 {
+	transform: rotateY(90deg) translateZ(100px);
+}
+
+.l3 {
+	transform: rotateY(180deg) translateZ(100px);
+}
+
+.l4 {
+	transform: rotateX(90deg) translateZ(100px);
+}
+
+.l5 {
+	transform: rotateY(-90deg) translateZ(100px);
+}
+
+.l6 {
+	transform: rotateX(-90deg) translateZ(100px);
+}
+
+@keyframes rotate {
+	0% {
+		translate: rotateY(90deg);
+	}
+	100% {
+		transform: rotateX(0deg) 
+		rotateY(360deg)
+		rotateZ(360deg);
+	}
+}
+
+/* Proporción en monitores */
+
+
+@media (min-width: 1600px) { /* Responsive para monitores grandes */
+  #paginas {
+		width: 40%;
+		margin: 10px auto;
+	}
+
+	#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+		gap: 40px;
+	}
+
+	#paginas a {
+		font-size: 22px;
+		margin-left: 20px;
+	}
+
+  .contenido h1 {
+    margin-left: 250px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1599px) { /* Responsive para monitores de laptop, un poco pequeños y otros más grandes */
+	#paginas {
+		width: 50%;
+		margin: 10px auto;
+	}
+	
+	#paginas nav { /* Hace que la caja sea flexible para estilizarlo */
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+ 
+	}
+
+	#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+		gap: 32px;
+	}
+
+	#paginas a { /* Estiliza el contenido dentro de la etiqueta "a" */
+		font-size: 20px;
+		margin-left: 16px;
+	}
+
+	.contenido h1 {
+		margin-left: 250px;
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1199px) { /* Responsive en tablets/pantallas pequeñas */
+  #paginas {
+		width: 70%;
+		margin: 10px auto;
+	}
+
+	#enlaces { /* Modifica el bloque "div" haciendo que se vean más organizados los elementos */
+		gap: 32px;
+	}
+
+	#paginas a { /* Estiliza el contenido dentro de la etiqueta "a" */
+		font-size: 18px;
+		margin-left: 12px;
+	}
+
+  .contenido {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .contenido h1 {
+    font-size: 3em;
+    margin: 0 auto;
+  }
+
+  .contenido h6 {
+  	font-size: 1.3em;
+    margin: 0 auto 20px;
+    text-align: center;
+  }
+
+  .contenido p {
+  	text-align: justify;
+  	word-spacing: 0.025rem;
+  	hyphens: auto;
+  	letter-spacing: -0.1rem;
+  	width: 52%;
+  	font-size: 19.5px;
+  	margin: 0 auto;
+  }
+
+  #texto {
+    margin-top: 10vh; 
+  }
+
+  #foto img {
+    width: 120px;     /* más pequeña la foto */
+    height: 120px;
+    margin: 10px auto; /* centrada y con espacio arriba */
+  }
+
+}
